@@ -4,4 +4,7 @@ import vue from '@vitejs/plugin-vue'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
+  server: {
+    allowedHosts: [".localhost", "localhost", "humble.omont.ch", ".omont.ch"]
+  }
 })
